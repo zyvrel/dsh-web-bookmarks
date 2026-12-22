@@ -4,6 +4,8 @@
 
 一个给 DeepSeek Harness（DSH）使用的左侧栏网页收藏插件。把常用网站收在一个本地面板里，点击收藏即可在 DSH 右侧的内置浏览器中打开。
 
+> 这是一个社区插件，不是 DeepSeek 官方项目。
+
 ![网页收藏面板](assets/bookmarks-light.png)
 
 ![在 DSH 右侧内置浏览器打开](assets/builtin-browser.png)
@@ -52,6 +54,8 @@
 ## English
 
 A local bookmark shelf for DeepSeek Harness (DSH) that adds a **Browser** entry to the left sidebar. Click a saved card to return to the current conversation and open the page in DSH's built-in browser in the right sidebar.
+
+> This is a community plugin, not an official DeepSeek project.
 
 ![Bookmarks panel](assets/bookmarks-light.png)
 

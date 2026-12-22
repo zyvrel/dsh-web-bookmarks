@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web bookmarks",
+    "description": "Adds a Browser entry to the left sidebar with a local shelf for frequently used web pages. Add a name and URL, search bookmarks, or edit and delete a bookmark. Clicking a bookmark returns to the current conversation and opens the page in DSH's built-in browser in the right sidebar; if no conversation is selected, a blank one is opened to host the browser. Changes stay in this browser only and are not sent to the model or synced across devices. Disabling the plugin hides the entry but keeps the saved bookmarks."
+  }
+}

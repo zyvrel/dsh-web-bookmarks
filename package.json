@@ -1,0 +1,58 @@
+{
+  "name": "@local/web-bookmarks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local bookmark shelf in the left sidebar that opens web pages in DSH's built-in browser.",
+  "license": "MIT",
+  "author": "CLAREdevelop",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CLAREdevelop/dsh-web-bookmarks.git"
+  },
+  "homepage": "https://github.com/CLAREdevelop/dsh-web-bookmarks#readme",
+  "bugs": {
+    "url": "https://github.com/CLAREdevelop/dsh-web-bookmarks/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "bookmarks",
+    "browser",
+    "local-first"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "assets"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar-browser"
+      ]
+    }
+  }
+}

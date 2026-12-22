@@ -1,0 +1,3 @@
+- insert:
+    - id: web-bookmarks
+      name: '@local/web-bookmarks'
